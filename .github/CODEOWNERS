@@ -1,0 +1,8 @@
+/.github/** @turbonomic/turbo-devops
+/.travis/** @turbonomic/turbo-devops
+/.travis.yml @turbonomic/turbo-devops
+/readme.md @turbonomic/turbo-devops
+/.secrets.baseline @turbonomic/turbo-devops
+/.pre-commit-config.yaml @turbonomic/turbo-devops
+**/src/** @turbonomic/turbo-appinfra-integrations
+

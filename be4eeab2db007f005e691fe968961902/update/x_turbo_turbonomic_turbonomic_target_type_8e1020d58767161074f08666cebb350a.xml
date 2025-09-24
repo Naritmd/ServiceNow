@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_turbo_turbonomic_turbonomic_target_type">
+    <x_turbo_turbonomic_turbonomic_target_type action="INSERT_OR_UPDATE">
+        <description>Apption Cloudability target</description>
+        <internal_name>APPTIO_CLOUDABILITY</internal_name>
+        <name>Apptio Cloudability</name>
+        <sys_class_name>x_turbo_turbonomic_turbonomic_target_type</sys_class_name>
+        <sys_created_by>Alex.Petrean@ibm.com</sys_created_by>
+        <sys_created_on>2025-02-04 23:51:46</sys_created_on>
+        <sys_id>8e1020d58767161074f08666cebb350a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Apptio Cloudability</sys_name>
+        <sys_package display_value="Turbonomic Actions" source="x_turbo_turbonomic">be4eeab2db007f005e691fe968961902</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Turbonomic Actions">be4eeab2db007f005e691fe968961902</sys_scope>
+        <sys_update_name>x_turbo_turbonomic_turbonomic_target_type_8e1020d58767161074f08666cebb350a</sys_update_name>
+        <sys_updated_by>Alex.Petrean@ibm.com</sys_updated_by>
+        <sys_updated_on>2025-02-04 23:51:46</sys_updated_on>
+    </x_turbo_turbonomic_turbonomic_target_type>
+</record_update>

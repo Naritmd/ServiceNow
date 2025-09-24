@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="update_synch=true" db_object_id="e80b1e6787df565074f08666cebb3563" extends="sys_metadata" label="Turbonomic Target Type" max_length="40" name="x_turbo_turbonomic_turbonomic_target_type" type="collection">
+        <element label="Internal Name" max_length="255" name="internal_name" type="string"/>
+        <element label="Description" max_length="500" name="description" type="string"/>
+        <element label="Name" max_length="255" name="name" type="string"/>
+    </element>
+</database>

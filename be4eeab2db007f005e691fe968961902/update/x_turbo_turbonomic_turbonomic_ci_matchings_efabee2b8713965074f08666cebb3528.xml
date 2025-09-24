@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_turbo_turbonomic_turbonomic_ci_matchings">
+    <x_turbo_turbonomic_turbonomic_ci_matchings action="INSERT_OR_UPDATE">
+        <ci_table_column>correlation_id</ci_table_column>
+        <ci_table_name>cmdb_ci_vmware_instance</ci_table_name>
+        <entity_type display_value="VirtualMachine">757ae22b8713965074f08666cebb3581</entity_type>
+        <name>CI Matching for vCenter virtual machines</name>
+        <setting_id/>
+        <sys_class_name>x_turbo_turbonomic_turbonomic_ci_matchings</sys_class_name>
+        <sys_created_by>Alex.Petrean@ibm.com</sys_created_by>
+        <sys_created_on>2025-01-30 23:32:26</sys_created_on>
+        <sys_id>efabee2b8713965074f08666cebb3528</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>CI Matching for vCenter virtual machines</sys_name>
+        <sys_package display_value="Turbonomic Actions" source="x_turbo_turbonomic">be4eeab2db007f005e691fe968961902</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Turbonomic Actions">be4eeab2db007f005e691fe968961902</sys_scope>
+        <sys_update_name>x_turbo_turbonomic_turbonomic_ci_matchings_efabee2b8713965074f08666cebb3528</sys_update_name>
+        <sys_updated_by>Alex.Petrean@ibm.com</sys_updated_by>
+        <sys_updated_on>2025-02-14 22:48:08</sys_updated_on>
+        <target_type display_value="vCenter">523aeae78713965074f08666cebb35bb</target_type>
+    </x_turbo_turbonomic_turbonomic_ci_matchings>
+</record_update>

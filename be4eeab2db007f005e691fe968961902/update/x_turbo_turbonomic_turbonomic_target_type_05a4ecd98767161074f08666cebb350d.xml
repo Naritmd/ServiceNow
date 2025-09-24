@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_turbo_turbonomic_turbonomic_target_type">
+    <x_turbo_turbonomic_turbonomic_target_type action="INSERT_OR_UPDATE">
+        <description>GCP Project target</description>
+        <internal_name>GCP_PROJECT</internal_name>
+        <name>GCP Project</name>
+        <sys_class_name>x_turbo_turbonomic_turbonomic_target_type</sys_class_name>
+        <sys_created_by>Alex.Petrean@ibm.com</sys_created_by>
+        <sys_created_on>2025-02-05 00:11:24</sys_created_on>
+        <sys_id>05a4ecd98767161074f08666cebb350d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GCP Project</sys_name>
+        <sys_package display_value="Turbonomic Actions" source="x_turbo_turbonomic">be4eeab2db007f005e691fe968961902</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Turbonomic Actions">be4eeab2db007f005e691fe968961902</sys_scope>
+        <sys_update_name>x_turbo_turbonomic_turbonomic_target_type_05a4ecd98767161074f08666cebb350d</sys_update_name>
+        <sys_updated_by>Alex.Petrean@ibm.com</sys_updated_by>
+        <sys_updated_on>2025-02-05 00:11:24</sys_updated_on>
+    </x_turbo_turbonomic_turbonomic_target_type>
+</record_update>
